@@ -86,7 +86,7 @@ export default function HomePage() {
         </div>
 
         {/* Title */}
-        <h1 className="mb-2 text-3xl font-bold text-gray-800">哄哄模拟器</h1>
+        <h1 className="mb-2 text-3xl font-bold text-purple-600">哄哄模拟器</h1>
         <p className="mb-8 text-gray-500">情侣吵架后不知道怎么哄？来试试吧！</p>
 
         {/* Gender Selection */}
